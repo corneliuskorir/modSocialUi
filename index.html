@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>modulestest</title>
+  </head>
+  <body class="bg-gray-100">
+    <header class="flex p-5 shadow items-center mb-8 bg-gray-50">
+      <h3 class="mr-auto text-3xl text-orange-700">Mod Social</h3>
+      <ul class="columns-2 flex items-center gap-8">
+        <li>Login</li>
+        <li class="p-2 bg-orange-500 text-white rounded">Register</li>
+      </ul>
+    </header>
+
+    <main class="flex flex-col items-center gap-5 pb-8">
+      <div class="creat-post grow w-96 p-2 bg-white rounded-2xl">
+        <div class="flex gap-3">
+          <div class="w-10 h-10 rounded-full overflow-hidden">
+            <img
+              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
+              alt=""
+            />
+          </div>
+          <div class="grow flex flex-col gap-3 justify-center">
+            <div
+              class="flex rounded-full overflow-hidden bg-gray-100 p-2 items-center"
+            >
+              <input
+                type="text"
+                placeholder="Share something..."
+                class="grow pl-3 focus:outline-none text-base"
+              />
+              <i class="bi bi-emoji-smile text-xl text-gray-400"></i>
+            </div>
+
+            <div
+              class="flex gap-3 justify-start items-center font-semibold text-sm text-gray-400"
+            >
+              <div class="flex gap-2 items-center text-sm">
+                <i class="bi bi-image"></i>
+                <p>Image</p>
+              </div>
+              <div class="flex gap-2 items-center text-sm">
+                <i class="bi bi-camera-video"></i>
+                <p>Video</p>
+              </div>
+              <div class="flex gap-2 items-center text-sm">
+                <i class="bi bi-bar-chart"></i>
+                <p>Poll</p>
+              </div>
+              <div class="grow flex gap-2 items-center text-sm justify-end">
+                <i class="bi bi-globe-americas"></i>
+                <p>Poll</p>
+                <i class="bi bi-chevron-down"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="posts-div flex flex-col gap-5">
+        <div class="post rounded-lg shadow w-96 p-3 bg-white">
+          <div class="post-info flex gap-2 items-center pb-3">
+            <div class="rounded-full w-10 h-10 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cGVyc29ufGVufDB8fDB8fHww"
+                alt=""
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="flex flex-col justify-center items-start">
+              <p class="text-sm text-gray-600 font-semibold">Cornelius K</p>
+              <p class="text-tiny/2 text-gray-300">12 minutes ago</p>
+            </div>
+            <div class="grow flex justify-end">
+              <i class="bi bi-three-dots-vertical text-right"></i>
+            </div>
+          </div>
+
+          <div class="caption flex gap-2 items-center pb-3">
+            <p class="text-sm font-medium">Took this today.</p>
+          </div>
+
+          <div class="post-img rounded overflow-hidden max-h-80">
+            <img
+              src="https://images.unsplash.com/photo-1781644444361-b9dcee78b159?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw3fHx8ZW58MHx8fHx8"
+              alt=""
+              class="w-full object-cover"
+            />
+          </div>
+
+          <div class="flex items-center gap-3 pt-3 pb-5">
+            <div class="flex gap-1 items-center">
+              <i class="bi bi-hand-thumbs-up fill-blue-300"></i>
+              <p class="font-semibold text-sm">320k</p>
+            </div>
+            <div class="flex gap-1 items-center justify-center">
+              <i class="bi bi-chat-dots font-semibold"></i>
+              <p class="font-semibold text-sm">4k</p>
+            </div>
+            <div class="flex gap-1 items-center justify-center">
+              <i class="bi bi-bookmark font-semibold"></i>
+              <p class="font-semibold text-sm">300</p>
+            </div>
+            <div class="grow flex justify-end items-center">
+              <i class="bi bi-send font-semibold"></i>
+            </div>
+          </div>
+
+          <div class="flex flex-col justify-between comments">
+            <div class="flex flex-col gap-1 rounded-xl p-2 bg-gray-50">
+              <div class="flex gap-2">
+                <div class="rounded-full w-8 h-8 overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
+                    alt=""
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="flex flex-col justify-center items-start">
+                  <p class="text-sm text-gray-500 font-semibold">Jack Quaid</p>
+                  <p class="text-tiny/2 text-gray-300">7 min ago</p>
+                </div>
+              </div>
+              <div>
+                <p class="text-gray-500 text-tiny/3">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut
+                  non id, doloribus animi corporis incidunt dolor commodi
+                  architecto delectus. Dicta.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-2 items-center text-gray-400 justify-end pt-2">
+              <i class="bi bi-chevron-down text-tiny"></i>
+              <p class="text-base text-sm text-tiny">View more</p>
+            </div>
+          </div>
+        </div>
+        <div class="post rounded-lg shadow w-96 p-3 bg-white">
+          <div class="post-info flex gap-2 items-center pb-3">
+            <div class="rounded-full w-10 h-10 overflow-hidden">
+              <img
+                src="https://plus.unsplash.com/premium_photo-1671656349322-41de944d259b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
+                alt=""
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="flex flex-col justify-center items-start">
+              <p class="text-sm text-gray-600 font-semibold">Silas chymera</p>
+              <p class="text-tiny/2 text-gray-300">1 hour ago</p>
+            </div>
+            <div class="grow flex justify-end">
+              <i class="bi bi-three-dots-vertical text-right"></i>
+            </div>
+          </div>
+
+          <div class="caption flex gap-2 items-center pb-3">
+            <p class="text-sm font-medium">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Et,
+              ducimus!
+            </p>
+          </div>
+
+          <div class="post-img rounded overflow-hidden max-h-80">
+            <img
+              src="https://images.unsplash.com/photo-1783248767657-d571f3e4e1d6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDIyfGhtZW52UWhVbXhNfHxlbnwwfHx8fHw%3D"
+              alt=""
+              class="w-full object-cover"
+            />
+          </div>
+
+          <div class="flex items-center gap-3 pt-3 pb-5">
+            <div class="flex gap-1 items-center">
+              <i class="bi bi-hand-thumbs-up fill-blue-300"></i>
+              <p class="font-semibold text-sm">20k</p>
+            </div>
+            <div class="flex gap-1 items-center justify-center">
+              <i class="bi bi-chat-dots font-semibold"></i>
+              <p class="font-semibold text-sm">850</p>
+            </div>
+            <div class="flex gap-1 items-center justify-center">
+              <i class="bi bi-bookmark font-semibold"></i>
+              <p class="font-semibold text-sm">80</p>
+            </div>
+            <div class="grow flex justify-end items-center">
+              <i class="bi bi-send font-semibold"></i>
+            </div>
+          </div>
+
+          <div class="flex flex-col justify-between comments">
+            <div class="flex flex-col gap-1 rounded-xl p-2 bg-gray-50">
+              <div class="flex gap-2">
+                <div class="rounded-full w-8 h-8 overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1499952127939-9bbf5af6c51c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
+                    alt=""
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="flex flex-col justify-center items-start">
+                  <p class="text-sm text-gray-500 font-semibold">
+                    Vickie Reese
+                  </p>
+                  <p class="text-tiny/2 text-gray-300">34 min ago</p>
+                </div>
+              </div>
+              <div>
+                <p class="text-gray-500 text-tiny/3">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sed
+                  possimus sunt animi nulla temporibus cumque.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-2 items-center text-gray-400 justify-end pt-2">
+              <i class="bi bi-chevron-down text-tiny"></i>
+              <p class="text-base text-sm text-tiny">View more</p>
+            </div>
+          </div>
+        </div>
+        <div class="post rounded-lg shadow w-96 p-3 bg-white">
+          <div class="post-info flex gap-2 items-center pb-3">
+            <div class="rounded-full w-10 h-10 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8cGVyc29ufGVufDB8fDB8fHww"
+                alt=""
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="flex flex-col justify-center items-start">
+              <p class="text-sm text-gray-600 font-semibold">
+                Robin Gutenshburgen
+              </p>
+              <p class="text-tiny/2 text-gray-300">4 days ago</p>
+            </div>
+            <div class="grow flex justify-end">
+              <i class="bi bi-three-dots-vertical text-right"></i>
+            </div>
+          </div>
+
+          <div class="caption flex gap-2 items-center pb-3">
+            <p class="text-sm font-medium">Lorem ipsum dolor sit amet.</p>
+          </div>
+
+          <div class="post-img rounded overflow-hidden max-h-80">
+            <img
+              src="https://images.unsplash.com/photo-1777715329911-045b24983ef6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDcwfGhtZW52UWhVbXhNfHxlbnwwfHx8fHw%3D"
+              alt=""
+              class="w-full object-cover"
+            />
+          </div>
+
+          <div class="flex items-center gap-3 pt-3 pb-5">
+            <div class="flex gap-1 items-center">
+              <i class="bi bi-hand-thumbs-up fill-blue-300"></i>
+              <p class="font-semibold text-sm">400</p>
+            </div>
+            <div class="flex gap-1 items-center justify-center">
+              <i class="bi bi-chat-dots font-semibold"></i>
+              <p class="font-semibold text-sm">20</p>
+            </div>
+            <div class="flex gap-1 items-center justify-center">
+              <i class="bi bi-bookmark font-semibold"></i>
+              <p class="font-semibold text-sm">5</p>
+            </div>
+            <div class="grow flex justify-end items-center">
+              <i class="bi bi-send font-semibold"></i>
+            </div>
+          </div>
+
+          <div class="flex flex-col justify-between comments">
+            <div class="flex flex-col gap-1 rounded-xl p-2 bg-gray-50">
+              <div class="flex gap-2">
+                <div class="rounded-full w-8 h-8 overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8cGVyc29ufGVufDB8fDB8fHww"
+                    alt=""
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div class="flex flex-col justify-center items-start">
+                  <p class="text-sm text-gray-500 font-semibold">
+                    Sammy Slator
+                  </p>
+                  <p class="text-tiny/2 text-gray-300">2 days ago</p>
+                </div>
+              </div>
+              <div>
+                <p class="text-gray-500 text-tiny/3">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Fugit, debitis iure quam ipsam labore sint dolorum officia
+                  aliquid deserunt esse, laudantium error ex doloremque? Impedit
+                  tenetur quidem consectetur ipsa iste!
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-2 items-center text-gray-400 justify-end pt-2">
+              <i class="bi bi-chevron-down text-tiny"></i>
+              <p class="text-base text-sm text-tiny">View more</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
