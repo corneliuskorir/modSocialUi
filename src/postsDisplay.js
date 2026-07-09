@@ -77,12 +77,12 @@ export function postComponent(post) {
         
 
           <div class="flex flex-col justify-between comments">
-            ${post.comments.map(commentComponent).join("")}
-            <div class="flex gap-2 items-center text-gray-400 justify-end pt-2">
+            
+          </div>
+          <div class="flex gap-2 items-center text-gray-400 justify-end pt-2">
               <i class="bi bi-chevron-down text-tiny"></i>
               <p class="text-base text-sm text-tiny">View more</p>
             </div>
-          </div>
         </div>`;
 }
 
