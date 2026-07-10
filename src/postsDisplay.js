@@ -4,7 +4,7 @@ export function postsDisplayComponent() {
 }
 
 export function postComponent(post) {
-  return `<div class="post rounded-lg shadow w-96 p-3 bg-white">
+  return `<div id='post-${post.id}' class="post rounded-lg shadow w-96 p-3 bg-white">
           <div class="post-info flex gap-2 items-center pb-3">
             <div class="rounded-full w-10 h-10 overflow-hidden">
               <img
@@ -55,17 +55,19 @@ export function postComponent(post) {
           </div>
 
           <div class="create-comment mb-5">
-        <form class="flex gap-3 items-center" action="">
+        <form class="create-comment-form flex gap-3 items-center" action="" autocomplete="off">
           <div class="w-8 h-8 rounded-full overflow-hidden">
             <img
               src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
               alt=""
             />
+            <input type="hidden" name="profileImgUrl" value="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D" />
           </div>
           <div
             class="flex grow rounded-full overflow-hidden bg-gray-50 p-2 items-center"
           >
             <input
+            name="comment"
               type="text"
               placeholder="Share comment..."
               class="grow pl-3 focus:outline-none text-base"
@@ -76,7 +78,7 @@ export function postComponent(post) {
       </div>
         
 
-          <div class="flex flex-col justify-between comments">
+          <div id='comments-${post.id}' class="flex flex-col justify-between gap-2 comments">
             
           </div>
           <div class="flex gap-2 items-center text-gray-400 justify-end pt-2">
@@ -87,7 +89,7 @@ export function postComponent(post) {
 }
 
 export function commentComponent(comment) {
-  return `<div class="comment flex flex-col gap-1 rounded-xl p-2 bg-gray-50">
+  return `<div id='comment${comment.id}' class="comment flex flex-col gap-2 rounded-xl p-2 bg-gray-50">
               <div class="flex gap-2 items-center">
                 <div class="rounded-full w-5 h-5 overflow-hidden">
                   <img
@@ -97,10 +99,10 @@ export function commentComponent(comment) {
                   />
                 </div>
                 <div class="flex flex-col justify-center items-start">
-                  <p class="text-sm text-gray-500 font-semibold">
+                  <p class="text-tiny text-gray-500 font-semibold">
                     ${comment.user}
                   </p>
-                  <p class="text-tiny/2 text-gray-300">${comment.timeStamp}</p>
+                  <p class="text-tiny/1 text-gray-300">${comment.timeStamp}</p>
                 </div>
               </div>
               <div>
